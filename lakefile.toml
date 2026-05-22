@@ -1,0 +1,24 @@
+name = "Duper"
+precompileModules = true
+preferReleaseBuild = true
+defaultTargets = ["Duper"]
+
+[[require]]
+name = "auto"
+# git = "https://github.com/leanprover-community/lean-auto.git"
+# rev = "v4.29.0-hammer"
+path = "/home/srghma/projects/lean-auto"
+
+[[require]]
+name = "batteries"
+# git = "https://github.com/leanprover-community/batteries"
+# rev = "v4.29.0"
+path = "/home/srghma/projects/batteries"
+
+[[lean_lib]]
+name = "Duper"
+
+[[lean_exe]]
+name = "duper"
+root = "Main"
+default = true
